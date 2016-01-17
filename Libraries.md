@@ -29,6 +29,7 @@
 # Sample Apps + Samples
 
 * [sylvanc/hpscluster](https://github.com/sylvanc/hpscluster)
+* [sylvanc/pony-lecture](https://github.com/sylvanc/pony-lecture)
 * [pbuda/pony-chat](https://github.com/pbuda/pony-chat)
 * [SeanTAllen/pony-echo-server](https://github.com/SeanTAllen/pony-echo-server)
 * [matsu-chara/pony-net-example](https://github.com/matsu-chara/pony-net-example)
